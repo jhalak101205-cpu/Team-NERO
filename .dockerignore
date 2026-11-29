@@ -1,0 +1,15 @@
+# Exclude heavy/local directories from Docker build context
+node_modules
+frontend
+**/venv
+**/__pycache__
+*.pyc
+.git
+*.log
+.env
+*.env
+rag_app/.env
+rag_app/chroma_db
+BhumiNexus_*.pdf
+BhumiNexus_*.png
+BhumiNexus_*.html
